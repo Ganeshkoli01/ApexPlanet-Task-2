@@ -1,0 +1,4 @@
+clv_tier,customer_count,customer_share_pct,avg_clv_per_customer,total_tier_revenue,revenue_contribution_pct
+Tier 2: Mid Value (150k - 300k),245,25.87,216390.4,53015647.4,38.03
+Tier 1: High Value (>= 300k),119,12.57,396043.83,47129215.18,33.81
+Tier 3: Standard (< 150k),583,61.56,67332.04,39254577.07,28.16

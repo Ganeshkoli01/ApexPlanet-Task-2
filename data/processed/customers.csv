@@ -1,0 +1,948 @@
+Customer_ID,Customer_Name,Gender,Age,Age_Group,City
+CUST1004,Customer_191,Female,64,55+ (Boomer/Senior),Bengaluru
+CUST1017,Customer_387,Female,42,40-54 (Gen X),Pune
+CUST1026,Customer_445,Female,65,55+ (Boomer/Senior),Kolkata
+CUST1032,Customer_20,Female,22,Under 25 (Gen Z),Pune
+CUST1038,Customer_454,Male,32,25-39 (Millennial),Patna
+CUST1049,Customer_243,Female,55,55+ (Boomer/Senior),Hyderabad
+CUST1088,Customer_1,Male,40,40-54 (Gen X),Patna
+CUST1090,Customer_316,Female,45,40-54 (Gen X),Patna
+CUST1094,Customer_91,Female,31,25-39 (Millennial),Patna
+CUST1104,Customer_328,Female,64,55+ (Boomer/Senior),Hyderabad
+CUST1106,Customer_135,Male,31,25-39 (Millennial),Patna
+CUST1113,Customer_104,Female,33,25-39 (Millennial),Gaya
+CUST1122,Customer_447,Female,65,55+ (Boomer/Senior),Kolkata
+CUST1124,Customer_360,Female,18,Under 25 (Gen Z),Patna
+CUST1149,Customer_14,Female,40,40-54 (Gen X),Hyderabad
+CUST1159,Customer_492,Male,30,25-39 (Millennial),Pune
+CUST1170,Customer_67,Male,37,25-39 (Millennial),Mumbai
+CUST1175,Customer_472,Female,20,Under 25 (Gen Z),Gaya
+CUST1183,Customer_189,Female,20,Under 25 (Gen Z),Gaya
+CUST1189,Customer_490,Female,39,25-39 (Millennial),Pune
+CUST1197,Customer_419,Male,36,25-39 (Millennial),Pune
+CUST1215,Customer_19,Male,35,25-39 (Millennial),Gaya
+CUST1231,Customer_339,Male,53,40-54 (Gen X),Patna
+CUST1246,Customer_165,Female,59,55+ (Boomer/Senior),Kolkata
+CUST1252,Customer_81,Male,24,Under 25 (Gen Z),Pune
+CUST1253,Customer_334,Female,32,25-39 (Millennial),Gaya
+CUST1256,Customer_279,Male,34,25-39 (Millennial),Kolkata
+CUST1258,Customer_443,Male,40,40-54 (Gen X),Hyderabad
+CUST1269,Customer_423,Female,22,Under 25 (Gen Z),Gaya
+CUST1284,Customer_375,Male,31,25-39 (Millennial),Bengaluru
+CUST1312,Customer_40,Male,30,25-39 (Millennial),Kolkata
+CUST1316,Customer_3,Female,37,25-39 (Millennial),Delhi
+CUST1334,Customer_364,Male,31,25-39 (Millennial),Kolkata
+CUST1339,Customer_107,Male,54,40-54 (Gen X),Kolkata
+CUST1357,Customer_361,Male,48,40-54 (Gen X),Delhi
+CUST1367,Customer_48,Female,21,Under 25 (Gen Z),Bengaluru
+CUST1396,Customer_479,Male,34,25-39 (Millennial),Pune
+CUST1399,Customer_431,Male,60,55+ (Boomer/Senior),Gaya
+CUST1401,Customer_151,Male,35,25-39 (Millennial),Delhi
+CUST1406,Customer_499,Male,52,40-54 (Gen X),Gaya
+CUST1419,Customer_226,Male,28,25-39 (Millennial),Mumbai
+CUST1433,Customer_391,Female,47,40-54 (Gen X),Mumbai
+CUST1436,Customer_144,Female,60,55+ (Boomer/Senior),Delhi
+CUST1442,Customer_371,Female,22,Under 25 (Gen Z),Pune
+CUST1443,Customer_315,Female,37,25-39 (Millennial),Patna
+CUST1452,Customer_68,Female,62,55+ (Boomer/Senior),Hyderabad
+CUST1453,Customer_60,Male,51,40-54 (Gen X),Gaya
+CUST1463,Customer_397,Female,38,Under 25 (Gen Z),Bengaluru
+CUST1468,Customer_266,Female,49,40-54 (Gen X),Kolkata
+CUST1479,Customer_375,Female,35,25-39 (Millennial),Bengaluru
+CUST1481,Customer_40,Female,40,40-54 (Gen X),Patna
+CUST1516,Customer_148,Male,52,40-54 (Gen X),Mumbai
+CUST1528,Customer_170,Male,46,40-54 (Gen X),Patna
+CUST1557,Customer_87,Female,39,25-39 (Millennial),Mumbai
+CUST1565,Customer_353,Female,27,25-39 (Millennial),Delhi
+CUST1577,Customer_59,Male,37,25-39 (Millennial),Delhi
+CUST1603,Customer_434,Female,37,25-39 (Millennial),Mumbai
+CUST1611,Customer_451,Male,49,40-54 (Gen X),Patna
+CUST1614,Customer_267,Female,52,40-54 (Gen X),Bengaluru
+CUST1616,Customer_288,Female,44,40-54 (Gen X),Delhi
+CUST1618,Customer_166,Male,40,40-54 (Gen X),Patna
+CUST1636,Customer_243,Female,63,55+ (Boomer/Senior),Patna
+CUST1637,Customer_70,Male,59,55+ (Boomer/Senior),Patna
+CUST1658,Customer_324,Male,52,40-54 (Gen X),Hyderabad
+CUST1662,Customer_365,Female,31,25-39 (Millennial),Pune
+CUST1673,Customer_103,Male,18,Under 25 (Gen Z),Gaya
+CUST1681,Customer_160,Male,60,55+ (Boomer/Senior),Delhi
+CUST1691,Customer_177,Male,55,55+ (Boomer/Senior),Mumbai
+CUST1710,Customer_355,Female,46,40-54 (Gen X),Hyderabad
+CUST1711,Customer_36,Female,20,Under 25 (Gen Z),Bengaluru
+CUST1713,Customer_457,Female,27,25-39 (Millennial),Bengaluru
+CUST1743,Customer_222,Male,56,55+ (Boomer/Senior),Hyderabad
+CUST1753,Customer_493,Female,58,55+ (Boomer/Senior),Hyderabad
+CUST1758,Customer_335,Male,61,55+ (Boomer/Senior),Patna
+CUST1759,Customer_71,Female,64,55+ (Boomer/Senior),Delhi
+CUST1762,Customer_141,Male,27,25-39 (Millennial),Delhi
+CUST1764,Customer_47,Male,24,Under 25 (Gen Z),Hyderabad
+CUST1766,Customer_319,Male,27,25-39 (Millennial),Kolkata
+CUST1779,Customer_378,Female,65,55+ (Boomer/Senior),Delhi
+CUST1780,Customer_250,Male,64,55+ (Boomer/Senior),Hyderabad
+CUST1790,Customer_12,Male,43,40-54 (Gen X),Hyderabad
+CUST1806,Customer_354,Male,58,55+ (Boomer/Senior),Patna
+CUST1808,Customer_150,Male,56,55+ (Boomer/Senior),Patna
+CUST1822,Customer_174,Male,39,25-39 (Millennial),Kolkata
+CUST1833,Customer_357,Male,63,55+ (Boomer/Senior),Gaya
+CUST1835,Customer_81,Female,61,55+ (Boomer/Senior),Gaya
+CUST1840,Customer_90,Female,43,40-54 (Gen X),Kolkata
+CUST1841,Customer_129,Male,45,40-54 (Gen X),Kolkata
+CUST1887,Customer_209,Male,21,Under 25 (Gen Z),Hyderabad
+CUST1890,Customer_277,Male,21,Under 25 (Gen Z),Gaya
+CUST1906,Customer_76,Male,36,25-39 (Millennial),Hyderabad
+CUST1928,Customer_17,Female,30,25-39 (Millennial),Mumbai
+CUST1932,Customer_369,Male,35,25-39 (Millennial),Delhi
+CUST1936,Customer_15,Male,59,55+ (Boomer/Senior),Delhi
+CUST1940,Customer_40,Male,48,40-54 (Gen X),Gaya
+CUST1956,Customer_317,Female,22,Under 25 (Gen Z),Bengaluru
+CUST1960,Customer_367,Male,44,40-54 (Gen X),Kolkata
+CUST1962,Customer_116,Male,23,Under 25 (Gen Z),Delhi
+CUST1987,Customer_35,Male,24,Under 25 (Gen Z),Kolkata
+CUST1991,Customer_359,Female,41,40-54 (Gen X),Kolkata
+CUST1994,Customer_390,Male,38,40-54 (Gen X),Pune
+CUST1997,Customer_219,Female,34,25-39 (Millennial),Patna
+CUST2003,Customer_48,Female,35,25-39 (Millennial),Mumbai
+CUST2006,Customer_131,Male,50,40-54 (Gen X),Kolkata
+CUST2025,Customer_239,Female,37,25-39 (Millennial),Delhi
+CUST2027,Customer_458,Male,32,25-39 (Millennial),Gaya
+CUST2031,Customer_309,Female,45,40-54 (Gen X),Gaya
+CUST2039,Customer_32,Male,31,25-39 (Millennial),Mumbai
+CUST2051,Customer_103,Male,31,25-39 (Millennial),Bengaluru
+CUST2062,Customer_254,Male,58,55+ (Boomer/Senior),Patna
+CUST2079,Customer_35,Male,44,40-54 (Gen X),Mumbai
+CUST2088,Customer_382,Female,65,55+ (Boomer/Senior),Hyderabad
+CUST2093,Customer_428,Female,38,25-39 (Millennial),Mumbai
+CUST2094,Customer_165,Female,54,40-54 (Gen X),Hyderabad
+CUST2126,Customer_385,Male,34,25-39 (Millennial),Patna
+CUST2137,Customer_57,Female,40,40-54 (Gen X),Mumbai
+CUST2138,Customer_303,Female,42,40-54 (Gen X),Gaya
+CUST2152,Customer_99,Female,63,55+ (Boomer/Senior),Bengaluru
+CUST2157,Customer_31,Male,58,55+ (Boomer/Senior),Patna
+CUST2181,Customer_125,Female,41,40-54 (Gen X),Bengaluru
+CUST2190,Customer_318,Male,38,25-39 (Millennial),Hyderabad
+CUST2202,Customer_26,Female,26,25-39 (Millennial),Patna
+CUST2218,Customer_392,Male,57,55+ (Boomer/Senior),Delhi
+CUST2231,Customer_38,Male,51,40-54 (Gen X),Delhi
+CUST2236,Customer_173,Male,64,55+ (Boomer/Senior),Pune
+CUST2242,Customer_331,Female,53,40-54 (Gen X),Delhi
+CUST2256,Customer_284,Male,50,40-54 (Gen X),Hyderabad
+CUST2260,Customer_325,Male,54,40-54 (Gen X),Kolkata
+CUST2286,Customer_298,Female,39,25-39 (Millennial),Patna
+CUST2290,Customer_195,Male,56,55+ (Boomer/Senior),Mumbai
+CUST2295,Customer_319,Male,57,55+ (Boomer/Senior),Mumbai
+CUST2343,Customer_39,Male,28,25-39 (Millennial),Patna
+CUST2345,Customer_302,Male,48,40-54 (Gen X),Bengaluru
+CUST2350,Customer_205,Male,46,40-54 (Gen X),Pune
+CUST2364,Customer_290,Female,34,25-39 (Millennial),Hyderabad
+CUST2369,Customer_259,Male,56,55+ (Boomer/Senior),Mumbai
+CUST2378,Customer_95,Male,53,40-54 (Gen X),Hyderabad
+CUST2384,Customer_365,Male,49,40-54 (Gen X),Gaya
+CUST2394,Customer_293,Male,27,25-39 (Millennial),Patna
+CUST2403,Customer_258,Male,22,Under 25 (Gen Z),Pune
+CUST2411,Customer_292,Female,47,40-54 (Gen X),Mumbai
+CUST2418,Customer_425,Male,57,55+ (Boomer/Senior),Gaya
+CUST2423,Customer_376,Male,23,Under 25 (Gen Z),Hyderabad
+CUST2428,Customer_127,Female,52,40-54 (Gen X),Mumbai
+CUST2448,Customer_444,Female,59,55+ (Boomer/Senior),Kolkata
+CUST2457,Customer_462,Male,51,40-54 (Gen X),Kolkata
+CUST2463,Customer_390,Male,25,25-39 (Millennial),Bengaluru
+CUST2480,Customer_491,Female,59,55+ (Boomer/Senior),Gaya
+CUST2482,Customer_183,Male,65,55+ (Boomer/Senior),Mumbai
+CUST2515,Customer_470,Female,26,55+ (Boomer/Senior),Kolkata
+CUST2520,Customer_93,Female,34,25-39 (Millennial),Kolkata
+CUST2537,Customer_32,Female,30,25-39 (Millennial),Bengaluru
+CUST2542,Customer_219,Male,43,40-54 (Gen X),Hyderabad
+CUST2551,Customer_343,Male,19,Under 25 (Gen Z),Patna
+CUST2562,Customer_280,Male,65,55+ (Boomer/Senior),Bengaluru
+CUST2565,Customer_360,Female,52,40-54 (Gen X),Hyderabad
+CUST2586,Customer_386,Male,64,55+ (Boomer/Senior),Pune
+CUST2589,Customer_426,Male,49,40-54 (Gen X),Delhi
+CUST2597,Customer_354,Male,22,Under 25 (Gen Z),Kolkata
+CUST2599,Customer_390,Male,35,25-39 (Millennial),Mumbai
+CUST2604,Customer_356,Male,40,40-54 (Gen X),Kolkata
+CUST2632,Customer_321,Male,56,55+ (Boomer/Senior),Kolkata
+CUST2644,Customer_222,Male,24,Under 25 (Gen Z),Pune
+CUST2650,Customer_276,Female,56,55+ (Boomer/Senior),Kolkata
+CUST2661,Customer_370,Male,41,40-54 (Gen X),Delhi
+CUST2669,Customer_151,Male,46,40-54 (Gen X),Bengaluru
+CUST2671,Customer_58,Male,52,40-54 (Gen X),Delhi
+CUST2672,Customer_324,Female,27,25-39 (Millennial),Pune
+CUST2680,Customer_90,Female,65,55+ (Boomer/Senior),Patna
+CUST2687,Customer_190,Female,64,55+ (Boomer/Senior),Hyderabad
+CUST2690,Customer_11,Male,26,25-39 (Millennial),Delhi
+CUST2697,Customer_155,Male,49,40-54 (Gen X),Hyderabad
+CUST2705,Customer_117,Male,55,55+ (Boomer/Senior),Kolkata
+CUST2708,Customer_57,Male,52,40-54 (Gen X),Delhi
+CUST2714,Customer_98,Female,58,55+ (Boomer/Senior),Gaya
+CUST2742,Customer_216,Female,22,Under 25 (Gen Z),Delhi
+CUST2744,Customer_300,Male,28,25-39 (Millennial),Bengaluru
+CUST2757,Customer_366,Male,55,55+ (Boomer/Senior),Patna
+CUST2777,Customer_417,Male,49,40-54 (Gen X),Gaya
+CUST2779,Customer_336,Female,44,40-54 (Gen X),Patna
+CUST2791,Customer_20,Female,58,55+ (Boomer/Senior),Bengaluru
+CUST2793,Customer_462,Female,32,25-39 (Millennial),Gaya
+CUST2794,Customer_98,Female,35,25-39 (Millennial),Patna
+CUST2796,Customer_471,Male,29,25-39 (Millennial),Patna
+CUST2804,Customer_115,Female,32,25-39 (Millennial),Pune
+CUST2812,Customer_249,Male,55,55+ (Boomer/Senior),Gaya
+CUST2827,Customer_287,Male,35,25-39 (Millennial),Hyderabad
+CUST2832,Customer_204,Male,22,Under 25 (Gen Z),Pune
+CUST2834,Customer_98,Male,40,40-54 (Gen X),Kolkata
+CUST2835,Customer_468,Male,40,40-54 (Gen X),Kolkata
+CUST2836,Customer_434,Female,46,40-54 (Gen X),Patna
+CUST2859,Customer_395,Female,21,Under 25 (Gen Z),Kolkata
+CUST2862,Customer_122,Male,25,25-39 (Millennial),Bengaluru
+CUST2863,Customer_375,Female,34,25-39 (Millennial),Patna
+CUST2867,Customer_221,Male,61,55+ (Boomer/Senior),Hyderabad
+CUST2870,Customer_495,Male,29,25-39 (Millennial),Patna
+CUST2871,Customer_8,Female,33,25-39 (Millennial),Delhi
+CUST2903,Customer_122,Female,31,25-39 (Millennial),Mumbai
+CUST2904,Customer_269,Female,60,55+ (Boomer/Senior),Bengaluru
+CUST2921,Customer_420,Male,27,25-39 (Millennial),Patna
+CUST2935,Customer_26,Male,28,25-39 (Millennial),Delhi
+CUST2953,Customer_435,Female,41,40-54 (Gen X),Kolkata
+CUST2956,Customer_177,Male,39,25-39 (Millennial),Patna
+CUST2967,Customer_483,Female,52,40-54 (Gen X),Mumbai
+CUST2969,Customer_287,Male,59,55+ (Boomer/Senior),Kolkata
+CUST2997,Customer_181,Female,23,Under 25 (Gen Z),Hyderabad
+CUST3001,Customer_341,Male,44,25-39 (Millennial),Gaya
+CUST3002,Customer_57,Male,61,55+ (Boomer/Senior),Mumbai
+CUST3004,Customer_162,Female,46,40-54 (Gen X),Pune
+CUST3006,Customer_256,Male,54,55+ (Boomer/Senior),Patna
+CUST3023,Customer_223,Female,43,40-54 (Gen X),Gaya
+CUST3024,Customer_332,Female,22,Under 25 (Gen Z),Patna
+CUST3044,Customer_27,Female,65,55+ (Boomer/Senior),Bengaluru
+CUST3054,Customer_96,Female,28,25-39 (Millennial),Mumbai
+CUST3059,Customer_104,Male,36,25-39 (Millennial),Patna
+CUST3075,Customer_249,Male,55,55+ (Boomer/Senior),Bengaluru
+CUST3078,Customer_230,Male,22,Under 25 (Gen Z),Gaya
+CUST3080,Customer_378,Female,41,40-54 (Gen X),Pune
+CUST3089,Customer_339,Female,35,25-39 (Millennial),Kolkata
+CUST3094,Customer_47,Female,49,40-54 (Gen X),Bengaluru
+CUST3107,Customer_99,Female,21,Under 25 (Gen Z),Kolkata
+CUST3127,Customer_182,Male,63,55+ (Boomer/Senior),Bengaluru
+CUST3129,Customer_138,Male,39,25-39 (Millennial),Hyderabad
+CUST3138,Customer_440,Female,30,25-39 (Millennial),Mumbai
+CUST3169,Customer_138,Female,41,40-54 (Gen X),Delhi
+CUST3186,Customer_412,Female,60,55+ (Boomer/Senior),Delhi
+CUST3189,Customer_384,Female,30,25-39 (Millennial),Kolkata
+CUST3194,Customer_114,Male,34,25-39 (Millennial),Kolkata
+CUST3210,Customer_15,Female,43,40-54 (Gen X),Mumbai
+CUST3212,Customer_415,Male,33,25-39 (Millennial),Gaya
+CUST3228,Customer_209,Female,55,55+ (Boomer/Senior),Patna
+CUST3237,Customer_341,Female,48,40-54 (Gen X),Kolkata
+CUST3260,Customer_237,Male,55,55+ (Boomer/Senior),Mumbai
+CUST3264,Customer_227,Female,51,40-54 (Gen X),Gaya
+CUST3265,Customer_256,Male,29,25-39 (Millennial),Gaya
+CUST3277,Customer_148,Female,46,40-54 (Gen X),Gaya
+CUST3281,Customer_243,Female,64,55+ (Boomer/Senior),Pune
+CUST3285,Customer_232,Female,30,25-39 (Millennial),Mumbai
+CUST3297,Customer_465,Male,47,40-54 (Gen X),Gaya
+CUST3298,Customer_155,Female,63,55+ (Boomer/Senior),Kolkata
+CUST3316,Customer_458,Female,41,40-54 (Gen X),Patna
+CUST3321,Customer_151,Female,20,Under 25 (Gen Z),Bengaluru
+CUST3327,Customer_94,Female,19,Under 25 (Gen Z),Pune
+CUST3330,Customer_450,Female,62,55+ (Boomer/Senior),Hyderabad
+CUST3341,Customer_263,Male,54,40-54 (Gen X),Gaya
+CUST3345,Customer_202,Female,35,25-39 (Millennial),Gaya
+CUST3365,Customer_80,Male,23,Under 25 (Gen Z),Delhi
+CUST3366,Customer_363,Male,39,55+ (Boomer/Senior),Delhi
+CUST3393,Customer_175,Female,24,Under 25 (Gen Z),Hyderabad
+CUST3397,Customer_101,Male,44,40-54 (Gen X),Gaya
+CUST3417,Customer_102,Male,36,25-39 (Millennial),Patna
+CUST3418,Customer_499,Female,33,25-39 (Millennial),Gaya
+CUST3430,Customer_184,Female,51,40-54 (Gen X),Kolkata
+CUST3438,Customer_98,Male,56,55+ (Boomer/Senior),Patna
+CUST3440,Customer_28,Female,32,25-39 (Millennial),Pune
+CUST3459,Customer_320,Male,19,Under 25 (Gen Z),Pune
+CUST3464,Customer_1,Female,18,Under 25 (Gen Z),Bengaluru
+CUST3473,Customer_20,Male,56,55+ (Boomer/Senior),Hyderabad
+CUST3497,Customer_408,Male,57,55+ (Boomer/Senior),Patna
+CUST3499,Customer_139,Male,20,Under 25 (Gen Z),Mumbai
+CUST3508,Customer_67,Male,46,25-39 (Millennial),Gaya
+CUST3522,Customer_67,Male,24,Under 25 (Gen Z),Bengaluru
+CUST3537,Customer_377,Female,24,Under 25 (Gen Z),Pune
+CUST3542,Customer_156,Male,51,40-54 (Gen X),Patna
+CUST3564,Customer_267,Male,41,40-54 (Gen X),Patna
+CUST3566,Customer_430,Female,45,40-54 (Gen X),Patna
+CUST3567,Customer_407,Male,21,Under 25 (Gen Z),Bengaluru
+CUST3576,Customer_397,Male,53,40-54 (Gen X),Hyderabad
+CUST3580,Customer_60,Female,56,55+ (Boomer/Senior),Gaya
+CUST3602,Customer_295,Male,54,40-54 (Gen X),Pune
+CUST3603,Customer_448,Female,56,55+ (Boomer/Senior),Delhi
+CUST3607,Customer_266,Female,64,55+ (Boomer/Senior),Patna
+CUST3618,Customer_131,Male,28,25-39 (Millennial),Pune
+CUST3623,Customer_1,Male,35,25-39 (Millennial),Mumbai
+CUST3625,Customer_382,Female,55,55+ (Boomer/Senior),Kolkata
+CUST3652,Customer_436,Male,59,55+ (Boomer/Senior),Hyderabad
+CUST3662,Customer_223,Female,34,25-39 (Millennial),Hyderabad
+CUST3668,Customer_415,Male,63,55+ (Boomer/Senior),Patna
+CUST3677,Customer_459,Female,34,25-39 (Millennial),Patna
+CUST3679,Customer_242,Male,48,40-54 (Gen X),Patna
+CUST3682,Customer_132,Female,56,55+ (Boomer/Senior),Kolkata
+CUST3685,Customer_94,Female,23,Under 25 (Gen Z),Delhi
+CUST3688,Customer_205,Female,38,25-39 (Millennial),Bengaluru
+CUST3689,Customer_179,Female,39,40-54 (Gen X),Delhi
+CUST3690,Customer_413,Female,32,25-39 (Millennial),Delhi
+CUST3714,Customer_295,Female,37,25-39 (Millennial),Patna
+CUST3723,Customer_208,Male,52,40-54 (Gen X),Kolkata
+CUST3730,Customer_273,Female,58,55+ (Boomer/Senior),Gaya
+CUST3741,Customer_461,Female,57,55+ (Boomer/Senior),Mumbai
+CUST3744,Customer_2,Female,20,Under 25 (Gen Z),Mumbai
+CUST3745,Customer_138,Female,55,55+ (Boomer/Senior),Hyderabad
+CUST3747,Customer_322,Female,47,40-54 (Gen X),Mumbai
+CUST3751,Customer_270,Male,36,25-39 (Millennial),Bengaluru
+CUST3759,Customer_313,Female,65,55+ (Boomer/Senior),Mumbai
+CUST3760,Customer_360,Female,63,55+ (Boomer/Senior),Bengaluru
+CUST3763,Customer_221,Female,44,25-39 (Millennial),Delhi
+CUST3767,Customer_470,Female,49,40-54 (Gen X),Hyderabad
+CUST3773,Customer_336,Female,34,40-54 (Gen X),Pune
+CUST3778,Customer_96,Female,39,25-39 (Millennial),Bengaluru
+CUST3794,Customer_315,Female,35,25-39 (Millennial),Hyderabad
+CUST3809,Customer_394,Female,44,40-54 (Gen X),Gaya
+CUST3820,Customer_312,Female,48,40-54 (Gen X),Delhi
+CUST3835,Customer_256,Male,45,40-54 (Gen X),Delhi
+CUST3839,Customer_274,Male,61,55+ (Boomer/Senior),Bengaluru
+CUST3843,Customer_209,Female,44,40-54 (Gen X),Bengaluru
+CUST3850,Customer_163,Female,27,25-39 (Millennial),Kolkata
+CUST3851,Customer_487,Male,59,55+ (Boomer/Senior),Delhi
+CUST3867,Customer_54,Female,41,40-54 (Gen X),Patna
+CUST3877,Customer_133,Male,18,Under 25 (Gen Z),Delhi
+CUST3887,Customer_371,Female,56,55+ (Boomer/Senior),Mumbai
+CUST3891,Customer_453,Male,65,55+ (Boomer/Senior),Mumbai
+CUST3911,Customer_304,Female,26,25-39 (Millennial),Gaya
+CUST3948,Customer_465,Male,38,25-39 (Millennial),Hyderabad
+CUST3952,Customer_71,Female,40,40-54 (Gen X),Hyderabad
+CUST3966,Customer_338,Female,47,40-54 (Gen X),Hyderabad
+CUST3972,Customer_336,Male,20,Under 25 (Gen Z),Gaya
+CUST3987,Customer_126,Female,55,55+ (Boomer/Senior),Pune
+CUST4002,Customer_388,Female,18,Under 25 (Gen Z),Gaya
+CUST4003,Customer_305,Female,54,40-54 (Gen X),Bengaluru
+CUST4009,Customer_273,Male,18,Under 25 (Gen Z),Hyderabad
+CUST4034,Customer_271,Female,32,25-39 (Millennial),Kolkata
+CUST4037,Customer_205,Male,30,25-39 (Millennial),Kolkata
+CUST4041,Customer_433,Female,31,25-39 (Millennial),Bengaluru
+CUST4062,Customer_23,Female,56,55+ (Boomer/Senior),Mumbai
+CUST4073,Customer_353,Female,25,25-39 (Millennial),Pune
+CUST4077,Customer_138,Male,50,40-54 (Gen X),Mumbai
+CUST4089,Customer_79,Male,42,40-54 (Gen X),Gaya
+CUST4094,Customer_382,Male,51,40-54 (Gen X),Hyderabad
+CUST4099,Customer_377,Female,55,55+ (Boomer/Senior),Delhi
+CUST4103,Customer_454,Male,33,25-39 (Millennial),Pune
+CUST4106,Customer_226,Male,33,25-39 (Millennial),Gaya
+CUST4109,Customer_31,Female,53,40-54 (Gen X),Delhi
+CUST4110,Customer_73,Female,59,55+ (Boomer/Senior),Kolkata
+CUST4112,Customer_71,Female,33,25-39 (Millennial),Kolkata
+CUST4132,Customer_47,Female,41,40-54 (Gen X),Patna
+CUST4137,Customer_221,Male,41,25-39 (Millennial),Gaya
+CUST4150,Customer_415,Female,31,25-39 (Millennial),Delhi
+CUST4167,Customer_113,Female,41,40-54 (Gen X),Kolkata
+CUST4169,Customer_307,Female,41,40-54 (Gen X),Hyderabad
+CUST4215,Customer_103,Male,28,25-39 (Millennial),Delhi
+CUST4229,Customer_234,Male,51,40-54 (Gen X),Hyderabad
+CUST4264,Customer_304,Female,26,25-39 (Millennial),Patna
+CUST4269,Customer_268,Female,65,55+ (Boomer/Senior),Gaya
+CUST4270,Customer_266,Male,30,25-39 (Millennial),Kolkata
+CUST4284,Customer_270,Male,46,40-54 (Gen X),Patna
+CUST4317,Customer_498,Female,50,40-54 (Gen X),Delhi
+CUST4337,Customer_269,Female,53,40-54 (Gen X),Kolkata
+CUST4363,Customer_161,Female,30,25-39 (Millennial),Delhi
+CUST4381,Customer_324,Female,39,25-39 (Millennial),Kolkata
+CUST4391,Customer_214,Male,36,25-39 (Millennial),Hyderabad
+CUST4414,Customer_194,Female,53,40-54 (Gen X),Delhi
+CUST4417,Customer_234,Male,52,40-54 (Gen X),Mumbai
+CUST4420,Customer_268,Male,38,25-39 (Millennial),Gaya
+CUST4431,Customer_177,Male,19,Under 25 (Gen Z),Gaya
+CUST4438,Customer_133,Female,56,55+ (Boomer/Senior),Kolkata
+CUST4457,Customer_212,Female,31,25-39 (Millennial),Hyderabad
+CUST4482,Customer_139,Male,53,40-54 (Gen X),Pune
+CUST4483,Customer_109,Female,63,55+ (Boomer/Senior),Patna
+CUST4488,Customer_414,Female,39,25-39 (Millennial),Kolkata
+CUST4496,Customer_53,Female,18,Under 25 (Gen Z),Bengaluru
+CUST4515,Customer_281,Female,48,40-54 (Gen X),Hyderabad
+CUST4527,Customer_359,Male,54,40-54 (Gen X),Mumbai
+CUST4532,Customer_68,Male,52,40-54 (Gen X),Pune
+CUST4537,Customer_9,Male,63,55+ (Boomer/Senior),Gaya
+CUST4553,Customer_489,Female,44,40-54 (Gen X),Kolkata
+CUST4559,Customer_466,Female,57,55+ (Boomer/Senior),Bengaluru
+CUST4565,Customer_359,Female,65,55+ (Boomer/Senior),Delhi
+CUST4569,Customer_238,Male,38,25-39 (Millennial),Patna
+CUST4584,Customer_138,Female,18,Under 25 (Gen Z),Pune
+CUST4598,Customer_96,Female,33,25-39 (Millennial),Patna
+CUST4601,Customer_82,Female,55,55+ (Boomer/Senior),Hyderabad
+CUST4602,Customer_150,Female,26,25-39 (Millennial),Pune
+CUST4625,Customer_296,Female,25,25-39 (Millennial),Gaya
+CUST4629,Customer_167,Female,40,40-54 (Gen X),Patna
+CUST4646,Customer_365,Female,36,25-39 (Millennial),Bengaluru
+CUST4650,Customer_370,Male,32,25-39 (Millennial),Delhi
+CUST4651,Customer_359,Male,54,40-54 (Gen X),Kolkata
+CUST4655,Customer_167,Male,35,25-39 (Millennial),Kolkata
+CUST4673,Customer_386,Female,42,40-54 (Gen X),Delhi
+CUST4685,Customer_22,Male,35,25-39 (Millennial),Gaya
+CUST4686,Customer_473,Male,27,25-39 (Millennial),Pune
+CUST4703,Customer_394,Male,58,55+ (Boomer/Senior),Patna
+CUST4705,Customer_53,Female,43,40-54 (Gen X),Hyderabad
+CUST4706,Customer_34,Female,47,55+ (Boomer/Senior),Delhi
+CUST4722,Customer_390,Male,63,55+ (Boomer/Senior),Bengaluru
+CUST4730,Customer_484,Female,20,Under 25 (Gen Z),Patna
+CUST4737,Customer_367,Female,22,Under 25 (Gen Z),Patna
+CUST4742,Customer_177,Male,21,Under 25 (Gen Z),Kolkata
+CUST4747,Customer_193,Male,44,40-54 (Gen X),Gaya
+CUST4750,Customer_78,Female,42,40-54 (Gen X),Delhi
+CUST4751,Customer_260,Male,20,Under 25 (Gen Z),Patna
+CUST4756,Customer_15,Female,56,55+ (Boomer/Senior),Bengaluru
+CUST4758,Customer_372,Male,63,55+ (Boomer/Senior),Pune
+CUST4777,Customer_233,Female,60,55+ (Boomer/Senior),Gaya
+CUST4796,Customer_380,Male,44,40-54 (Gen X),Bengaluru
+CUST4810,Customer_416,Male,18,Under 25 (Gen Z),Kolkata
+CUST4824,Customer_98,Male,24,Under 25 (Gen Z),Gaya
+CUST4829,Customer_202,Female,19,Under 25 (Gen Z),Mumbai
+CUST4845,Customer_401,Male,18,Under 25 (Gen Z),Mumbai
+CUST4849,Customer_209,Male,28,25-39 (Millennial),Patna
+CUST4869,Customer_392,Male,37,25-39 (Millennial),Kolkata
+CUST4881,Customer_389,Male,32,25-39 (Millennial),Patna
+CUST4888,Customer_13,Male,38,25-39 (Millennial),Pune
+CUST4901,Customer_327,Female,29,25-39 (Millennial),Mumbai
+CUST4926,Customer_102,Male,45,40-54 (Gen X),Delhi
+CUST4934,Customer_25,Male,41,40-54 (Gen X),Bengaluru
+CUST4941,Customer_457,Female,50,40-54 (Gen X),Mumbai
+CUST4943,Customer_198,Male,34,25-39 (Millennial),Mumbai
+CUST4947,Customer_352,Male,58,55+ (Boomer/Senior),Bengaluru
+CUST4958,Customer_160,Male,45,40-54 (Gen X),Gaya
+CUST4966,Customer_367,Female,47,40-54 (Gen X),Bengaluru
+CUST4973,Customer_443,Male,24,Under 25 (Gen Z),Kolkata
+CUST4977,Customer_359,Male,33,25-39 (Millennial),Mumbai
+CUST4979,Customer_273,Male,45,40-54 (Gen X),Mumbai
+CUST4982,Customer_370,Male,33,25-39 (Millennial),Delhi
+CUST4996,Customer_449,Female,62,55+ (Boomer/Senior),Hyderabad
+CUST4997,Customer_371,Male,31,25-39 (Millennial),Hyderabad
+CUST5005,Customer_176,Female,20,Under 25 (Gen Z),Kolkata
+CUST5010,Customer_46,Female,41,40-54 (Gen X),Pune
+CUST5025,Customer_159,Female,28,25-39 (Millennial),Patna
+CUST5036,Customer_468,Male,32,25-39 (Millennial),Patna
+CUST5057,Customer_158,Female,52,40-54 (Gen X),Patna
+CUST5063,Customer_50,Female,33,25-39 (Millennial),Mumbai
+CUST5079,Customer_348,Female,41,40-54 (Gen X),Bengaluru
+CUST5091,Customer_375,Male,47,40-54 (Gen X),Bengaluru
+CUST5097,Customer_302,Female,65,55+ (Boomer/Senior),Mumbai
+CUST5102,Customer_416,Female,41,40-54 (Gen X),Hyderabad
+CUST5113,Customer_271,Female,30,25-39 (Millennial),Kolkata
+CUST5128,Customer_192,Male,47,40-54 (Gen X),Bengaluru
+CUST5129,Customer_404,Male,54,40-54 (Gen X),Bengaluru
+CUST5133,Customer_86,Female,56,55+ (Boomer/Senior),Pune
+CUST5136,Customer_257,Male,30,25-39 (Millennial),Mumbai
+CUST5151,Customer_409,Female,55,55+ (Boomer/Senior),Bengaluru
+CUST5154,Customer_453,Male,20,Under 25 (Gen Z),Mumbai
+CUST5155,Customer_165,Male,57,55+ (Boomer/Senior),Bengaluru
+CUST5160,Customer_144,Female,52,40-54 (Gen X),Delhi
+CUST5168,Customer_295,Male,25,25-39 (Millennial),Hyderabad
+CUST5178,Customer_170,Male,23,Under 25 (Gen Z),Mumbai
+CUST5188,Customer_286,Male,53,40-54 (Gen X),Gaya
+CUST5206,Customer_327,Female,52,40-54 (Gen X),Patna
+CUST5211,Customer_215,Female,53,40-54 (Gen X),Patna
+CUST5214,Customer_142,Female,63,55+ (Boomer/Senior),Patna
+CUST5232,Customer_395,Male,54,40-54 (Gen X),Gaya
+CUST5233,Customer_108,Male,26,25-39 (Millennial),Mumbai
+CUST5240,Customer_379,Male,43,40-54 (Gen X),Patna
+CUST5244,Customer_44,Male,40,40-54 (Gen X),Pune
+CUST5249,Customer_236,Male,57,55+ (Boomer/Senior),Pune
+CUST5295,Customer_223,Female,58,55+ (Boomer/Senior),Kolkata
+CUST5318,Customer_376,Male,61,55+ (Boomer/Senior),Bengaluru
+CUST5319,Customer_129,Female,35,25-39 (Millennial),Mumbai
+CUST5338,Customer_269,Female,22,Under 25 (Gen Z),Patna
+CUST5355,Customer_108,Male,23,Under 25 (Gen Z),Delhi
+CUST5363,Customer_423,Male,39,55+ (Boomer/Senior),Delhi
+CUST5367,Customer_499,Female,25,25-39 (Millennial),Hyderabad
+CUST5373,Customer_256,Male,24,Under 25 (Gen Z),Delhi
+CUST5375,Customer_265,Male,60,55+ (Boomer/Senior),Bengaluru
+CUST5386,Customer_125,Male,47,40-54 (Gen X),Gaya
+CUST5389,Customer_362,Female,44,40-54 (Gen X),Mumbai
+CUST5406,Customer_164,Male,30,25-39 (Millennial),Kolkata
+CUST5413,Customer_20,Male,62,55+ (Boomer/Senior),Bengaluru
+CUST5415,Customer_460,Female,29,25-39 (Millennial),Delhi
+CUST5418,Customer_491,Female,41,40-54 (Gen X),Kolkata
+CUST5419,Customer_263,Female,65,55+ (Boomer/Senior),Patna
+CUST5430,Customer_333,Male,48,40-54 (Gen X),Mumbai
+CUST5431,Customer_396,Female,60,55+ (Boomer/Senior),Mumbai
+CUST5432,Customer_163,Male,57,55+ (Boomer/Senior),Patna
+CUST5433,Customer_355,Male,49,40-54 (Gen X),Delhi
+CUST5454,Customer_368,Female,19,Under 25 (Gen Z),Hyderabad
+CUST5455,Customer_287,Male,26,25-39 (Millennial),Bengaluru
+CUST5468,Customer_463,Male,32,25-39 (Millennial),Bengaluru
+CUST5477,Customer_249,Female,37,25-39 (Millennial),Kolkata
+CUST5505,Customer_189,Female,38,25-39 (Millennial),Bengaluru
+CUST5516,Customer_343,Male,21,Under 25 (Gen Z),Kolkata
+CUST5523,Customer_432,Male,40,40-54 (Gen X),Pune
+CUST5524,Customer_154,Male,44,40-54 (Gen X),Hyderabad
+CUST5529,Customer_227,Female,30,25-39 (Millennial),Bengaluru
+CUST5535,Customer_146,Male,28,25-39 (Millennial),Gaya
+CUST5569,Customer_188,Female,27,25-39 (Millennial),Pune
+CUST5585,Customer_289,Male,35,25-39 (Millennial),Kolkata
+CUST5600,Customer_176,Male,27,25-39 (Millennial),Bengaluru
+CUST5605,Customer_23,Female,30,25-39 (Millennial),Kolkata
+CUST5607,Customer_265,Female,61,55+ (Boomer/Senior),Gaya
+CUST5615,Customer_56,Female,63,55+ (Boomer/Senior),Bengaluru
+CUST5621,Customer_427,Female,62,55+ (Boomer/Senior),Delhi
+CUST5624,Customer_25,Male,22,Under 25 (Gen Z),Patna
+CUST5702,Customer_381,Female,48,40-54 (Gen X),Pune
+CUST5718,Customer_251,Female,62,55+ (Boomer/Senior),Kolkata
+CUST5726,Customer_192,Male,20,Under 25 (Gen Z),Pune
+CUST5743,Customer_248,Male,28,25-39 (Millennial),Gaya
+CUST5762,Customer_404,Female,20,Under 25 (Gen Z),Mumbai
+CUST5766,Customer_85,Male,27,25-39 (Millennial),Gaya
+CUST5778,Customer_346,Male,37,25-39 (Millennial),Patna
+CUST5791,Customer_113,Male,62,55+ (Boomer/Senior),Patna
+CUST5806,Customer_103,Female,52,55+ (Boomer/Senior),Mumbai
+CUST5829,Customer_37,Male,32,25-39 (Millennial),Delhi
+CUST5835,Customer_362,Male,20,Under 25 (Gen Z),Patna
+CUST5851,Customer_418,Male,50,40-54 (Gen X),Patna
+CUST5869,Customer_415,Male,23,Under 25 (Gen Z),Delhi
+CUST5871,Customer_335,Female,39,25-39 (Millennial),Delhi
+CUST5876,Customer_389,Female,42,40-54 (Gen X),Patna
+CUST5899,Customer_500,Female,31,25-39 (Millennial),Gaya
+CUST5903,Customer_396,Female,27,25-39 (Millennial),Hyderabad
+CUST5926,Customer_308,Male,54,40-54 (Gen X),Gaya
+CUST5932,Customer_183,Female,62,55+ (Boomer/Senior),Gaya
+CUST5933,Customer_92,Male,29,25-39 (Millennial),Mumbai
+CUST5945,Customer_49,Female,40,40-54 (Gen X),Kolkata
+CUST5988,Customer_266,Male,43,40-54 (Gen X),Kolkata
+CUST6002,Customer_83,Male,46,40-54 (Gen X),Delhi
+CUST6006,Customer_344,Male,38,25-39 (Millennial),Delhi
+CUST6028,Customer_58,Male,39,25-39 (Millennial),Delhi
+CUST6037,Customer_121,Male,28,25-39 (Millennial),Patna
+CUST6067,Customer_316,Male,40,55+ (Boomer/Senior),Patna
+CUST6082,Customer_301,Male,58,55+ (Boomer/Senior),Mumbai
+CUST6096,Customer_53,Female,51,40-54 (Gen X),Patna
+CUST6111,Customer_204,Female,27,25-39 (Millennial),Hyderabad
+CUST6116,Customer_343,Female,32,25-39 (Millennial),Gaya
+CUST6136,Customer_328,Male,22,Under 25 (Gen Z),Hyderabad
+CUST6142,Customer_410,Male,37,25-39 (Millennial),Patna
+CUST6149,Customer_181,Female,32,25-39 (Millennial),Patna
+CUST6152,Customer_438,Female,39,25-39 (Millennial),Bengaluru
+CUST6162,Customer_165,Male,42,40-54 (Gen X),Mumbai
+CUST6173,Customer_51,Male,22,Under 25 (Gen Z),Pune
+CUST6180,Customer_73,Male,64,55+ (Boomer/Senior),Patna
+CUST6206,Customer_18,Male,50,40-54 (Gen X),Kolkata
+CUST6228,Customer_466,Female,41,40-54 (Gen X),Pune
+CUST6236,Customer_312,Female,43,40-54 (Gen X),Kolkata
+CUST6238,Customer_258,Male,55,55+ (Boomer/Senior),Gaya
+CUST6241,Customer_242,Male,55,55+ (Boomer/Senior),Hyderabad
+CUST6258,Customer_229,Male,52,40-54 (Gen X),Pune
+CUST6260,Customer_455,Male,37,25-39 (Millennial),Gaya
+CUST6279,Customer_97,Female,21,Under 25 (Gen Z),Kolkata
+CUST6288,Customer_407,Male,55,55+ (Boomer/Senior),Kolkata
+CUST6309,Customer_345,Female,55,55+ (Boomer/Senior),Mumbai
+CUST6311,Customer_257,Female,65,55+ (Boomer/Senior),Mumbai
+CUST6314,Customer_66,Female,19,Under 25 (Gen Z),Gaya
+CUST6316,Customer_59,Male,40,40-54 (Gen X),Pune
+CUST6319,Customer_393,Female,32,25-39 (Millennial),Bengaluru
+CUST6336,Customer_63,Male,52,40-54 (Gen X),Delhi
+CUST6340,Customer_125,Female,37,25-39 (Millennial),Gaya
+CUST6345,Customer_420,Male,32,25-39 (Millennial),Hyderabad
+CUST6348,Customer_412,Female,22,Under 25 (Gen Z),Kolkata
+CUST6389,Customer_484,Male,27,25-39 (Millennial),Kolkata
+CUST6394,Customer_338,Female,57,55+ (Boomer/Senior),Bengaluru
+CUST6407,Customer_157,Female,44,25-39 (Millennial),Delhi
+CUST6410,Customer_301,Male,61,55+ (Boomer/Senior),Gaya
+CUST6413,Customer_490,Female,50,40-54 (Gen X),Patna
+CUST6414,Customer_82,Male,30,25-39 (Millennial),Delhi
+CUST6421,Customer_218,Male,22,Under 25 (Gen Z),Gaya
+CUST6432,Customer_194,Male,62,55+ (Boomer/Senior),Mumbai
+CUST6436,Customer_288,Male,52,40-54 (Gen X),Bengaluru
+CUST6442,Customer_10,Male,62,55+ (Boomer/Senior),Kolkata
+CUST6444,Customer_251,Female,23,Under 25 (Gen Z),Mumbai
+CUST6467,Customer_181,Female,24,Under 25 (Gen Z),Pune
+CUST6504,Customer_357,Male,34,25-39 (Millennial),Kolkata
+CUST6511,Customer_15,Male,54,40-54 (Gen X),Mumbai
+CUST6518,Customer_410,Female,44,40-54 (Gen X),Hyderabad
+CUST6522,Customer_468,Male,61,55+ (Boomer/Senior),Mumbai
+CUST6531,Customer_218,Male,57,55+ (Boomer/Senior),Kolkata
+CUST6532,Customer_348,Male,36,25-39 (Millennial),Pune
+CUST6538,Customer_365,Female,37,25-39 (Millennial),Pune
+CUST6540,Customer_230,Male,19,Under 25 (Gen Z),Kolkata
+CUST6564,Customer_216,Female,59,55+ (Boomer/Senior),Patna
+CUST6565,Customer_431,Female,50,40-54 (Gen X),Gaya
+CUST6571,Customer_156,Female,43,40-54 (Gen X),Pune
+CUST6578,Customer_194,Female,64,55+ (Boomer/Senior),Hyderabad
+CUST6584,Customer_449,Male,21,Under 25 (Gen Z),Mumbai
+CUST6585,Customer_214,Male,21,Under 25 (Gen Z),Hyderabad
+CUST6589,Customer_367,Male,30,25-39 (Millennial),Kolkata
+CUST6600,Customer_242,Female,58,55+ (Boomer/Senior),Bengaluru
+CUST6618,Customer_311,Male,19,Under 25 (Gen Z),Pune
+CUST6621,Customer_104,Female,19,Under 25 (Gen Z),Mumbai
+CUST6625,Customer_121,Male,18,Under 25 (Gen Z),Hyderabad
+CUST6627,Customer_353,Male,57,55+ (Boomer/Senior),Patna
+CUST6631,Customer_141,Male,58,55+ (Boomer/Senior),Kolkata
+CUST6638,Customer_350,Male,45,40-54 (Gen X),Bengaluru
+CUST6654,Customer_66,Female,38,25-39 (Millennial),Pune
+CUST6655,Customer_192,Female,31,25-39 (Millennial),Pune
+CUST6658,Customer_274,Male,60,55+ (Boomer/Senior),Patna
+CUST6678,Customer_241,Male,41,40-54 (Gen X),Kolkata
+CUST6684,Customer_426,Male,59,55+ (Boomer/Senior),Bengaluru
+CUST6697,Customer_137,Male,26,25-39 (Millennial),Pune
+CUST6704,Customer_335,Female,32,Under 25 (Gen Z),Mumbai
+CUST6706,Customer_215,Male,54,40-54 (Gen X),Mumbai
+CUST6707,Customer_420,Male,33,25-39 (Millennial),Pune
+CUST6714,Customer_31,Female,41,40-54 (Gen X),Patna
+CUST6719,Customer_394,Female,30,25-39 (Millennial),Patna
+CUST6727,Customer_452,Female,34,25-39 (Millennial),Mumbai
+CUST6728,Customer_413,Male,64,55+ (Boomer/Senior),Bengaluru
+CUST6748,Customer_2,Female,40,40-54 (Gen X),Patna
+CUST6752,Customer_52,Male,65,55+ (Boomer/Senior),Kolkata
+CUST6762,Customer_235,Male,47,40-54 (Gen X),Delhi
+CUST6773,Customer_200,Male,22,Under 25 (Gen Z),Hyderabad
+CUST6780,Customer_262,Female,42,40-54 (Gen X),Hyderabad
+CUST6783,Customer_7,Male,30,25-39 (Millennial),Kolkata
+CUST6791,Customer_430,Female,22,Under 25 (Gen Z),Pune
+CUST6806,Customer_316,Male,46,40-54 (Gen X),Pune
+CUST6814,Customer_70,Male,62,55+ (Boomer/Senior),Bengaluru
+CUST6815,Customer_295,Female,43,40-54 (Gen X),Patna
+CUST6821,Customer_73,Male,24,Under 25 (Gen Z),Pune
+CUST6828,Customer_222,Male,50,40-54 (Gen X),Bengaluru
+CUST6845,Customer_337,Male,46,25-39 (Millennial),Hyderabad
+CUST6860,Customer_168,Male,30,25-39 (Millennial),Bengaluru
+CUST6862,Customer_257,Female,45,40-54 (Gen X),Patna
+CUST6870,Customer_53,Female,51,40-54 (Gen X),Hyderabad
+CUST6881,Customer_158,Female,41,40-54 (Gen X),Delhi
+CUST6887,Customer_423,Male,21,Under 25 (Gen Z),Delhi
+CUST6921,Customer_68,Female,62,55+ (Boomer/Senior),Patna
+CUST6927,Customer_165,Male,23,Under 25 (Gen Z),Gaya
+CUST6932,Customer_304,Male,31,25-39 (Millennial),Kolkata
+CUST6933,Customer_224,Female,23,Under 25 (Gen Z),Patna
+CUST6938,Customer_344,Female,43,40-54 (Gen X),Kolkata
+CUST6944,Customer_460,Male,33,25-39 (Millennial),Gaya
+CUST6969,Customer_83,Female,41,40-54 (Gen X),Hyderabad
+CUST6987,Customer_107,Female,31,25-39 (Millennial),Gaya
+CUST6995,Customer_374,Male,33,25-39 (Millennial),Hyderabad
+CUST6997,Customer_244,Male,28,25-39 (Millennial),Gaya
+CUST7016,Customer_88,Female,33,25-39 (Millennial),Pune
+CUST7026,Customer_317,Male,32,25-39 (Millennial),Bengaluru
+CUST7031,Customer_224,Female,37,25-39 (Millennial),Gaya
+CUST7033,Customer_359,Male,33,25-39 (Millennial),Gaya
+CUST7037,Customer_45,Male,34,25-39 (Millennial),Mumbai
+CUST7042,Customer_137,Male,60,55+ (Boomer/Senior),Kolkata
+CUST7059,Customer_224,Female,51,40-54 (Gen X),Delhi
+CUST7062,Customer_92,Male,52,40-54 (Gen X),Bengaluru
+CUST7065,Customer_335,Female,24,Under 25 (Gen Z),Bengaluru
+CUST7068,Customer_106,Male,24,Under 25 (Gen Z),Hyderabad
+CUST7072,Customer_4,Female,62,55+ (Boomer/Senior),Gaya
+CUST7082,Customer_492,Female,21,Under 25 (Gen Z),Bengaluru
+CUST7091,Customer_1,Female,48,40-54 (Gen X),Mumbai
+CUST7093,Customer_174,Male,23,Under 25 (Gen Z),Mumbai
+CUST7104,Customer_498,Male,34,25-39 (Millennial),Mumbai
+CUST7110,Customer_176,Male,60,55+ (Boomer/Senior),Hyderabad
+CUST7117,Customer_6,Female,53,40-54 (Gen X),Gaya
+CUST7152,Customer_423,Female,22,Under 25 (Gen Z),Patna
+CUST7164,Customer_251,Male,64,55+ (Boomer/Senior),Pune
+CUST7173,Customer_44,Male,21,Under 25 (Gen Z),Hyderabad
+CUST7176,Customer_434,Male,33,25-39 (Millennial),Bengaluru
+CUST7177,Customer_40,Male,21,Under 25 (Gen Z),Hyderabad
+CUST7178,Customer_478,Male,64,55+ (Boomer/Senior),Bengaluru
+CUST7185,Customer_285,Female,61,55+ (Boomer/Senior),Delhi
+CUST7186,Customer_150,Female,36,25-39 (Millennial),Mumbai
+CUST7187,Customer_149,Male,38,25-39 (Millennial),Patna
+CUST7188,Customer_180,Male,50,25-39 (Millennial),Bengaluru
+CUST7196,Customer_286,Male,40,40-54 (Gen X),Delhi
+CUST7219,Customer_391,Male,30,25-39 (Millennial),Pune
+CUST7221,Customer_478,Male,39,25-39 (Millennial),Gaya
+CUST7226,Customer_421,Male,51,40-54 (Gen X),Mumbai
+CUST7228,Customer_200,Female,21,Under 25 (Gen Z),Bengaluru
+CUST7236,Customer_366,Male,38,25-39 (Millennial),Gaya
+CUST7238,Customer_335,Female,54,40-54 (Gen X),Delhi
+CUST7249,Customer_144,Male,29,25-39 (Millennial),Kolkata
+CUST7263,Customer_120,Male,55,55+ (Boomer/Senior),Hyderabad
+CUST7277,Customer_320,Female,62,55+ (Boomer/Senior),Mumbai
+CUST7283,Customer_262,Male,34,25-39 (Millennial),Mumbai
+CUST7285,Customer_493,Female,18,Under 25 (Gen Z),Hyderabad
+CUST7309,Customer_266,Female,52,40-54 (Gen X),Delhi
+CUST7315,Customer_283,Female,45,40-54 (Gen X),Mumbai
+CUST7317,Customer_70,Female,40,40-54 (Gen X),Delhi
+CUST7341,Customer_457,Female,49,40-54 (Gen X),Hyderabad
+CUST7361,Customer_159,Male,20,Under 25 (Gen Z),Hyderabad
+CUST7371,Customer_463,Female,38,25-39 (Millennial),Bengaluru
+CUST7374,Customer_375,Female,42,55+ (Boomer/Senior),Patna
+CUST7388,Customer_6,Male,48,40-54 (Gen X),Hyderabad
+CUST7405,Customer_15,Male,57,55+ (Boomer/Senior),Mumbai
+CUST7413,Customer_4,Male,54,40-54 (Gen X),Kolkata
+CUST7416,Customer_191,Female,54,40-54 (Gen X),Hyderabad
+CUST7445,Customer_233,Female,60,55+ (Boomer/Senior),Bengaluru
+CUST7462,Customer_379,Male,40,40-54 (Gen X),Patna
+CUST7465,Customer_345,Female,58,55+ (Boomer/Senior),Bengaluru
+CUST7473,Customer_372,Female,36,25-39 (Millennial),Mumbai
+CUST7476,Customer_45,Female,21,Under 25 (Gen Z),Hyderabad
+CUST7484,Customer_478,Male,36,25-39 (Millennial),Gaya
+CUST7491,Customer_139,Female,46,40-54 (Gen X),Bengaluru
+CUST7494,Customer_188,Female,30,25-39 (Millennial),Mumbai
+CUST7501,Customer_2,Female,40,40-54 (Gen X),Gaya
+CUST7504,Customer_183,Male,52,40-54 (Gen X),Pune
+CUST7522,Customer_322,Female,53,40-54 (Gen X),Kolkata
+CUST7544,Customer_225,Male,26,25-39 (Millennial),Mumbai
+CUST7564,Customer_478,Female,20,Under 25 (Gen Z),Patna
+CUST7568,Customer_12,Male,51,55+ (Boomer/Senior),Gaya
+CUST7574,Customer_66,Female,43,40-54 (Gen X),Delhi
+CUST7578,Customer_245,Female,38,25-39 (Millennial),Delhi
+CUST7587,Customer_223,Male,27,25-39 (Millennial),Pune
+CUST7588,Customer_67,Male,47,40-54 (Gen X),Pune
+CUST7600,Customer_208,Male,23,Under 25 (Gen Z),Pune
+CUST7609,Customer_327,Female,41,40-54 (Gen X),Pune
+CUST7613,Customer_432,Male,22,Under 25 (Gen Z),Mumbai
+CUST7615,Customer_277,Male,37,25-39 (Millennial),Patna
+CUST7618,Customer_154,Male,25,25-39 (Millennial),Gaya
+CUST7621,Customer_375,Female,61,55+ (Boomer/Senior),Gaya
+CUST7625,Customer_251,Female,50,40-54 (Gen X),Patna
+CUST7628,Customer_120,Male,56,55+ (Boomer/Senior),Bengaluru
+CUST7631,Customer_115,Female,62,55+ (Boomer/Senior),Gaya
+CUST7650,Customer_453,Male,50,40-54 (Gen X),Kolkata
+CUST7654,Customer_172,Male,42,40-54 (Gen X),Delhi
+CUST7659,Customer_445,Male,20,Under 25 (Gen Z),Patna
+CUST7664,Customer_376,Female,43,40-54 (Gen X),Delhi
+CUST7676,Customer_42,Female,39,25-39 (Millennial),Bengaluru
+CUST7718,Customer_293,Male,26,25-39 (Millennial),Delhi
+CUST7724,Customer_365,Male,38,25-39 (Millennial),Kolkata
+CUST7757,Customer_494,Male,58,55+ (Boomer/Senior),Mumbai
+CUST7787,Customer_139,Male,40,40-54 (Gen X),Pune
+CUST7801,Customer_150,Male,41,40-54 (Gen X),Pune
+CUST7806,Customer_4,Female,64,55+ (Boomer/Senior),Hyderabad
+CUST7814,Customer_134,Female,20,Under 25 (Gen Z),Bengaluru
+CUST7824,Customer_21,Male,26,Under 25 (Gen Z),Pune
+CUST7844,Customer_469,Male,53,40-54 (Gen X),Patna
+CUST7863,Customer_316,Female,37,25-39 (Millennial),Gaya
+CUST7876,Customer_34,Male,57,55+ (Boomer/Senior),Bengaluru
+CUST7903,Customer_163,Female,60,55+ (Boomer/Senior),Bengaluru
+CUST7911,Customer_7,Male,59,55+ (Boomer/Senior),Delhi
+CUST7933,Customer_232,Male,50,40-54 (Gen X),Bengaluru
+CUST7937,Customer_158,Female,43,40-54 (Gen X),Mumbai
+CUST7944,Customer_282,Male,40,40-54 (Gen X),Patna
+CUST7981,Customer_196,Male,46,40-54 (Gen X),Mumbai
+CUST7988,Customer_383,Female,39,25-39 (Millennial),Mumbai
+CUST8000,Customer_275,Male,51,40-54 (Gen X),Kolkata
+CUST8010,Customer_187,Female,41,40-54 (Gen X),Hyderabad
+CUST8017,Customer_371,Male,37,25-39 (Millennial),Patna
+CUST8023,Customer_118,Female,50,40-54 (Gen X),Mumbai
+CUST8036,Customer_173,Male,44,40-54 (Gen X),Patna
+CUST8039,Customer_391,Female,55,55+ (Boomer/Senior),Kolkata
+CUST8049,Customer_384,Female,37,25-39 (Millennial),Delhi
+CUST8053,Customer_408,Male,56,55+ (Boomer/Senior),Delhi
+CUST8058,Customer_273,Female,60,55+ (Boomer/Senior),Pune
+CUST8065,Customer_92,Male,53,40-54 (Gen X),Kolkata
+CUST8067,Customer_283,Female,47,40-54 (Gen X),Patna
+CUST8075,Customer_401,Female,62,55+ (Boomer/Senior),Patna
+CUST8098,Customer_337,Female,26,25-39 (Millennial),Patna
+CUST8105,Customer_385,Male,52,40-54 (Gen X),Delhi
+CUST8110,Customer_268,Male,54,40-54 (Gen X),Delhi
+CUST8124,Customer_344,Female,33,25-39 (Millennial),Pune
+CUST8128,Customer_101,Male,48,40-54 (Gen X),Kolkata
+CUST8154,Customer_224,Female,47,40-54 (Gen X),Pune
+CUST8164,Customer_156,Female,34,25-39 (Millennial),Delhi
+CUST8195,Customer_388,Female,52,40-54 (Gen X),Patna
+CUST8199,Customer_39,Female,64,55+ (Boomer/Senior),Gaya
+CUST8200,Customer_147,Female,22,Under 25 (Gen Z),Patna
+CUST8211,Customer_62,Female,19,Under 25 (Gen Z),Gaya
+CUST8217,Customer_83,Female,43,40-54 (Gen X),Delhi
+CUST8225,Customer_468,Male,64,55+ (Boomer/Senior),Bengaluru
+CUST8229,Customer_161,Male,32,25-39 (Millennial),Pune
+CUST8242,Customer_492,Male,51,40-54 (Gen X),Mumbai
+CUST8268,Customer_18,Female,47,40-54 (Gen X),Kolkata
+CUST8269,Customer_104,Female,34,25-39 (Millennial),Bengaluru
+CUST8294,Customer_103,Female,30,25-39 (Millennial),Hyderabad
+CUST8298,Customer_489,Female,45,40-54 (Gen X),Delhi
+CUST8300,Customer_242,Female,44,40-54 (Gen X),Hyderabad
+CUST8311,Customer_225,Male,32,25-39 (Millennial),Bengaluru
+CUST8314,Customer_440,Female,28,25-39 (Millennial),Gaya
+CUST8316,Customer_121,Female,63,55+ (Boomer/Senior),Hyderabad
+CUST8318,Customer_189,Female,29,25-39 (Millennial),Kolkata
+CUST8319,Customer_362,Male,44,40-54 (Gen X),Delhi
+CUST8322,Customer_429,Male,28,25-39 (Millennial),Hyderabad
+CUST8325,Customer_16,Female,62,55+ (Boomer/Senior),Bengaluru
+CUST8338,Customer_90,Male,38,25-39 (Millennial),Pune
+CUST8346,Customer_384,Male,30,25-39 (Millennial),Hyderabad
+CUST8347,Customer_236,Male,55,55+ (Boomer/Senior),Hyderabad
+CUST8352,Customer_400,Male,44,40-54 (Gen X),Gaya
+CUST8364,Customer_325,Male,21,Under 25 (Gen Z),Hyderabad
+CUST8366,Customer_355,Female,65,55+ (Boomer/Senior),Bengaluru
+CUST8381,Customer_112,Male,40,40-54 (Gen X),Kolkata
+CUST8387,Customer_133,Female,48,40-54 (Gen X),Bengaluru
+CUST8390,Customer_297,Female,47,40-54 (Gen X),Mumbai
+CUST8399,Customer_160,Male,40,40-54 (Gen X),Mumbai
+CUST8408,Customer_249,Female,51,40-54 (Gen X),Delhi
+CUST8425,Customer_254,Male,47,40-54 (Gen X),Delhi
+CUST8430,Customer_277,Male,45,40-54 (Gen X),Gaya
+CUST8431,Customer_90,Male,28,25-39 (Millennial),Delhi
+CUST8453,Customer_68,Female,53,40-54 (Gen X),Patna
+CUST8455,Customer_468,Female,37,25-39 (Millennial),Bengaluru
+CUST8466,Customer_66,Male,43,40-54 (Gen X),Hyderabad
+CUST8467,Customer_104,Male,23,Under 25 (Gen Z),Bengaluru
+CUST8502,Customer_220,Male,47,40-54 (Gen X),Patna
+CUST8513,Customer_125,Female,49,40-54 (Gen X),Pune
+CUST8515,Customer_445,Male,22,Under 25 (Gen Z),Mumbai
+CUST8525,Customer_126,Female,40,40-54 (Gen X),Gaya
+CUST8532,Customer_323,Female,43,40-54 (Gen X),Delhi
+CUST8537,Customer_494,Female,50,40-54 (Gen X),Hyderabad
+CUST8575,Customer_481,Male,21,Under 25 (Gen Z),Patna
+CUST8578,Customer_154,Male,48,40-54 (Gen X),Kolkata
+CUST8583,Customer_290,Female,37,25-39 (Millennial),Delhi
+CUST8595,Customer_63,Female,44,40-54 (Gen X),Mumbai
+CUST8600,Customer_53,Male,42,40-54 (Gen X),Hyderabad
+CUST8623,Customer_84,Male,32,25-39 (Millennial),Hyderabad
+CUST8649,Customer_160,Male,30,25-39 (Millennial),Gaya
+CUST8650,Customer_384,Male,23,Under 25 (Gen Z),Gaya
+CUST8657,Customer_495,Female,58,55+ (Boomer/Senior),Delhi
+CUST8660,Customer_213,Female,42,40-54 (Gen X),Patna
+CUST8686,Customer_404,Female,56,55+ (Boomer/Senior),Patna
+CUST8691,Customer_252,Male,27,25-39 (Millennial),Patna
+CUST8700,Customer_233,Female,35,25-39 (Millennial),Mumbai
+CUST8704,Customer_440,Female,20,Under 25 (Gen Z),Kolkata
+CUST8708,Customer_293,Male,55,55+ (Boomer/Senior),Kolkata
+CUST8722,Customer_475,Male,21,Under 25 (Gen Z),Mumbai
+CUST8729,Customer_72,Male,48,40-54 (Gen X),Kolkata
+CUST8754,Customer_77,Male,28,25-39 (Millennial),Kolkata
+CUST8759,Customer_20,Female,64,55+ (Boomer/Senior),Hyderabad
+CUST8766,Customer_140,Female,47,40-54 (Gen X),Hyderabad
+CUST8789,Customer_4,Female,52,40-54 (Gen X),Delhi
+CUST8811,Customer_115,Female,50,40-54 (Gen X),Bengaluru
+CUST8813,Customer_83,Male,54,40-54 (Gen X),Bengaluru
+CUST8820,Customer_339,Female,39,25-39 (Millennial),Kolkata
+CUST8826,Customer_206,Female,20,Under 25 (Gen Z),Gaya
+CUST8834,Customer_413,Female,61,55+ (Boomer/Senior),Mumbai
+CUST8841,Customer_407,Female,36,25-39 (Millennial),Patna
+CUST8849,Customer_380,Female,19,Under 25 (Gen Z),Patna
+CUST8851,Customer_118,Male,64,55+ (Boomer/Senior),Kolkata
+CUST8859,Customer_53,Male,40,40-54 (Gen X),Patna
+CUST8871,Customer_345,Female,43,40-54 (Gen X),Kolkata
+CUST8877,Customer_105,Female,23,Under 25 (Gen Z),Kolkata
+CUST8887,Customer_487,Female,62,55+ (Boomer/Senior),Bengaluru
+CUST8899,Customer_482,Male,30,25-39 (Millennial),Delhi
+CUST8904,Customer_152,Female,28,25-39 (Millennial),Kolkata
+CUST8907,Customer_51,Male,47,40-54 (Gen X),Hyderabad
+CUST8908,Customer_190,Male,65,55+ (Boomer/Senior),Pune
+CUST8947,Customer_375,Female,65,55+ (Boomer/Senior),Patna
+CUST8962,Customer_440,Female,30,25-39 (Millennial),Kolkata
+CUST8975,Customer_315,Female,36,25-39 (Millennial),Gaya
+CUST8996,Customer_165,Male,59,55+ (Boomer/Senior),Hyderabad
+CUST9008,Customer_279,Female,54,40-54 (Gen X),Hyderabad
+CUST9009,Customer_424,Male,43,40-54 (Gen X),Mumbai
+CUST9017,Customer_51,Female,26,25-39 (Millennial),Delhi
+CUST9022,Customer_131,Female,49,40-54 (Gen X),Mumbai
+CUST9027,Customer_153,Female,43,40-54 (Gen X),Mumbai
+CUST9042,Customer_354,Female,31,25-39 (Millennial),Hyderabad
+CUST9047,Customer_363,Male,42,40-54 (Gen X),Patna
+CUST9055,Customer_359,Male,62,55+ (Boomer/Senior),Gaya
+CUST9059,Customer_288,Male,33,25-39 (Millennial),Delhi
+CUST9081,Customer_244,Female,44,55+ (Boomer/Senior),Mumbai
+CUST9089,Customer_177,Male,37,Under 25 (Gen Z),Patna
+CUST9092,Customer_97,Male,64,55+ (Boomer/Senior),Mumbai
+CUST9097,Customer_384,Male,26,25-39 (Millennial),Hyderabad
+CUST9104,Customer_443,Male,37,25-39 (Millennial),Bengaluru
+CUST9111,Customer_235,Female,61,55+ (Boomer/Senior),Kolkata
+CUST9113,Customer_175,Male,61,55+ (Boomer/Senior),Hyderabad
+CUST9123,Customer_395,Female,27,25-39 (Millennial),Mumbai
+CUST9125,Customer_19,Female,21,Under 25 (Gen Z),Mumbai
+CUST9131,Customer_249,Female,38,25-39 (Millennial),Delhi
+CUST9132,Customer_210,Female,21,Under 25 (Gen Z),Pune
+CUST9158,Customer_297,Male,61,55+ (Boomer/Senior),Gaya
+CUST9159,Customer_12,Female,40,40-54 (Gen X),Kolkata
+CUST9175,Customer_441,Male,36,25-39 (Millennial),Mumbai
+CUST9181,Customer_122,Female,24,Under 25 (Gen Z),Patna
+CUST9191,Customer_323,Male,38,25-39 (Millennial),Hyderabad
+CUST9203,Customer_70,Male,33,25-39 (Millennial),Delhi
+CUST9209,Customer_233,Female,35,Under 25 (Gen Z),Mumbai
+CUST9217,Customer_448,Female,39,25-39 (Millennial),Delhi
+CUST9219,Customer_132,Female,30,25-39 (Millennial),Gaya
+CUST9233,Customer_485,Male,35,25-39 (Millennial),Hyderabad
+CUST9248,Customer_451,Male,51,40-54 (Gen X),Mumbai
+CUST9253,Customer_371,Female,50,40-54 (Gen X),Pune
+CUST9259,Customer_276,Male,30,25-39 (Millennial),Hyderabad
+CUST9273,Customer_162,Female,32,25-39 (Millennial),Hyderabad
+CUST9282,Customer_322,Female,58,55+ (Boomer/Senior),Mumbai
+CUST9284,Customer_212,Female,44,40-54 (Gen X),Kolkata
+CUST9285,Customer_452,Female,49,40-54 (Gen X),Gaya
+CUST9287,Customer_281,Female,42,40-54 (Gen X),Bengaluru
+CUST9292,Customer_89,Male,33,25-39 (Millennial),Bengaluru
+CUST9297,Customer_488,Female,27,25-39 (Millennial),Kolkata
+CUST9299,Customer_13,Female,62,55+ (Boomer/Senior),Delhi
+CUST9303,Customer_321,Female,44,40-54 (Gen X),Kolkata
+CUST9304,Customer_216,Female,38,25-39 (Millennial),Bengaluru
+CUST9307,Customer_313,Female,36,25-39 (Millennial),Delhi
+CUST9319,Customer_434,Female,54,40-54 (Gen X),Pune
+CUST9324,Customer_58,Female,61,55+ (Boomer/Senior),Hyderabad
+CUST9325,Customer_352,Female,44,40-54 (Gen X),Mumbai
+CUST9339,Customer_127,Male,55,55+ (Boomer/Senior),Patna
+CUST9351,Customer_352,Male,36,25-39 (Millennial),Pune
+CUST9354,Customer_241,Female,46,40-54 (Gen X),Patna
+CUST9364,Customer_352,Female,62,55+ (Boomer/Senior),Gaya
+CUST9379,Customer_263,Female,38,25-39 (Millennial),Kolkata
+CUST9381,Customer_352,Male,48,40-54 (Gen X),Kolkata
+CUST9384,Customer_230,Female,28,25-39 (Millennial),Mumbai
+CUST9404,Customer_463,Female,19,Under 25 (Gen Z),Gaya
+CUST9414,Customer_359,Female,61,55+ (Boomer/Senior),Hyderabad
+CUST9421,Customer_355,Female,61,55+ (Boomer/Senior),Bengaluru
+CUST9449,Customer_178,Female,49,40-54 (Gen X),Mumbai
+CUST9450,Customer_230,Male,18,Under 25 (Gen Z),Bengaluru
+CUST9458,Customer_25,Male,41,Under 25 (Gen Z),Delhi
+CUST9464,Customer_357,Male,39,25-39 (Millennial),Gaya
+CUST9465,Customer_470,Male,50,40-54 (Gen X),Kolkata
+CUST9469,Customer_426,Female,28,Under 25 (Gen Z),Kolkata
+CUST9485,Customer_43,Male,57,55+ (Boomer/Senior),Mumbai
+CUST9486,Customer_19,Male,29,25-39 (Millennial),Hyderabad
+CUST9488,Customer_147,Male,37,25-39 (Millennial),Pune
+CUST9489,Customer_385,Male,61,55+ (Boomer/Senior),Delhi
+CUST9493,Customer_34,Male,35,25-39 (Millennial),Gaya
+CUST9501,Customer_241,Male,40,40-54 (Gen X),Delhi
+CUST9510,Customer_345,Female,42,Under 25 (Gen Z),Kolkata
+CUST9514,Customer_180,Female,28,25-39 (Millennial),Patna
+CUST9515,Customer_52,Female,29,25-39 (Millennial),Kolkata
+CUST9518,Customer_192,Male,22,Under 25 (Gen Z),Pune
+CUST9543,Customer_448,Female,45,40-54 (Gen X),Bengaluru
+CUST9544,Customer_140,Female,62,55+ (Boomer/Senior),Hyderabad
+CUST9551,Customer_230,Male,18,Under 25 (Gen Z),Bengaluru
+CUST9552,Customer_340,Male,30,25-39 (Millennial),Patna
+CUST9557,Customer_475,Male,47,40-54 (Gen X),Mumbai
+CUST9562,Customer_162,Male,39,25-39 (Millennial),Mumbai
+CUST9563,Customer_166,Male,24,Under 25 (Gen Z),Gaya
+CUST9565,Customer_350,Female,21,Under 25 (Gen Z),Mumbai
+CUST9567,Customer_218,Male,38,25-39 (Millennial),Delhi
+CUST9577,Customer_302,Male,46,40-54 (Gen X),Mumbai
+CUST9612,Customer_463,Male,21,Under 25 (Gen Z),Kolkata
+CUST9614,Customer_235,Male,23,Under 25 (Gen Z),Bengaluru
+CUST9619,Customer_491,Male,30,25-39 (Millennial),Pune
+CUST9622,Customer_224,Male,35,25-39 (Millennial),Kolkata
+CUST9627,Customer_444,Male,47,40-54 (Gen X),Gaya
+CUST9628,Customer_422,Male,27,25-39 (Millennial),Bengaluru
+CUST9642,Customer_162,Male,51,40-54 (Gen X),Delhi
+CUST9645,Customer_341,Female,27,25-39 (Millennial),Hyderabad
+CUST9649,Customer_322,Male,58,55+ (Boomer/Senior),Gaya
+CUST9650,Customer_361,Female,33,25-39 (Millennial),Hyderabad
+CUST9651,Customer_461,Female,60,55+ (Boomer/Senior),Delhi
+CUST9674,Customer_232,Female,41,40-54 (Gen X),Mumbai
+CUST9693,Customer_343,Male,34,40-54 (Gen X),Patna
+CUST9700,Customer_441,Female,25,25-39 (Millennial),Kolkata
+CUST9709,Customer_409,Male,40,40-54 (Gen X),Pune
+CUST9718,Customer_11,Female,57,55+ (Boomer/Senior),Patna
+CUST9724,Customer_220,Male,35,25-39 (Millennial),Pune
+CUST9728,Customer_338,Male,45,40-54 (Gen X),Gaya
+CUST9745,Customer_48,Male,27,25-39 (Millennial),Mumbai
+CUST9754,Customer_304,Male,19,Under 25 (Gen Z),Delhi
+CUST9770,Customer_494,Female,41,40-54 (Gen X),Mumbai
+CUST9776,Customer_345,Female,54,40-54 (Gen X),Delhi
+CUST9788,Customer_229,Male,64,55+ (Boomer/Senior),Hyderabad
+CUST9804,Customer_284,Male,32,25-39 (Millennial),Patna
+CUST9812,Customer_333,Female,20,Under 25 (Gen Z),Pune
+CUST9817,Customer_388,Male,45,40-54 (Gen X),Patna
+CUST9840,Customer_347,Female,38,25-39 (Millennial),Bengaluru
+CUST9846,Customer_298,Female,58,55+ (Boomer/Senior),Patna
+CUST9849,Customer_264,Female,53,40-54 (Gen X),Delhi
+CUST9869,Customer_394,Female,40,40-54 (Gen X),Hyderabad
+CUST9871,Customer_187,Female,27,25-39 (Millennial),Pune
+CUST9875,Customer_6,Male,49,40-54 (Gen X),Bengaluru
+CUST9882,Customer_103,Female,28,25-39 (Millennial),Kolkata
+CUST9900,Customer_496,Male,26,25-39 (Millennial),Bengaluru
+CUST9910,Customer_110,Male,18,Under 25 (Gen Z),Hyderabad
+CUST9927,Customer_357,Female,37,25-39 (Millennial),Bengaluru
+CUST9942,Customer_466,Female,38,25-39 (Millennial),Kolkata
+CUST9945,Customer_495,Male,24,Under 25 (Gen Z),Hyderabad
+CUST9952,Customer_453,Female,30,25-39 (Millennial),Bengaluru
+CUST9953,Customer_484,Female,50,40-54 (Gen X),Hyderabad
+CUST9957,Customer_116,Female,29,25-39 (Millennial),Pune
+CUST9962,Customer_161,Male,45,40-54 (Gen X),Mumbai
+CUST9966,Customer_199,Male,45,40-54 (Gen X),Kolkata
+CUST9994,Customer_13,Male,49,40-54 (Gen X),Delhi

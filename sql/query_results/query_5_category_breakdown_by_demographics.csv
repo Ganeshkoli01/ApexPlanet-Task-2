@@ -1,0 +1,11 @@
+category,gender,age_group,order_count,category_revenue,demographic_share_within_category_pct,demographic_rank
+Education,Female,40-54 (Gen X),31,4340906.69,17.34,1
+Education,Male,40-54 (Gen X),23,4185007.45,16.72,2
+Electronics,Male,25-39 (Millennial),62,10027344.99,19.75,1
+Electronics,Male,40-54 (Gen X),66,8149196.21,16.05,2
+Fashion,Female,40-54 (Gen X),27,3258504.29,16.43,1
+Fashion,Male,25-39 (Millennial),25,3175463.3,16.01,2
+Furniture,Male,25-39 (Millennial),25,3674831.34,17.08,1
+Furniture,Female,Under 25 (Gen Z),12,2876771.1,13.37,2
+Grocery,Male,40-54 (Gen X),29,4993765.82,22.46,1
+Grocery,Male,25-39 (Millennial),29,4411463.14,19.84,2

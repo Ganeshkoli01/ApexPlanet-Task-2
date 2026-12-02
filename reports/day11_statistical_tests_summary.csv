@@ -1,0 +1,4 @@
+Test_Name,Variables,Test_Statistic,P_Value,Significant_at_0.05,Conclusion
+One-Way ANOVA,Category vs Total_Sales,0.7171,5.8029e-01,False,No significant difference in order values across categories
+Chi-Square Independence Test,Gender vs Category,9.0936,5.8802e-02,False,Product choice is statistically independent of gender
+Welch's Two-Sample t-Test,Gender (M vs F) vs Total_Sales,0.6826,4.9501e-01,False,No statistically significant difference in spending between genders

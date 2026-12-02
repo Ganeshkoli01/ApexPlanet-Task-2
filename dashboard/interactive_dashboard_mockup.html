@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPlanet Executive BI Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #0a0e1a;
+            --bg-card: rgba(22, 29, 49, 0.75);
+            --bg-card-border: rgba(72, 202, 228, 0.2);
+            --primary-accent: #48cae4;
+            --primary-blue: #4361ee;
+            --primary-green: #06d6a0;
+            --primary-amber: #ffb703;
+            --text-main: #f8f9fa;
+            --text-muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Outfit', 'Inter', sans-serif;
+            background: linear-gradient(135deg, #070b14 0%, #0c1427 50%, #070b14 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 30px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 30px;
+        }
+        .header-title h1 {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #ffffff, #48cae4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .header-title p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .badge {
+            background: rgba(72, 202, 228, 0.15);
+            color: var(--primary-accent);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1px solid rgba(72, 202, 228, 0.3);
+        }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--bg-card-border);
+            border-radius: 14px;
+            padding: 22px;
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .kpi-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary-accent);
+            box-shadow: 0 10px 25px rgba(72, 202, 228, 0.15);
+        }
+        .kpi-title {
+            color: var(--text-muted);
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+        .kpi-value {
+            font-size: 30px;
+            font-weight: 700;
+            color: #fff;
+            margin: 10px 0 6px 0;
+        }
+        .kpi-sub {
+            font-size: 12px;
+            color: var(--primary-green);
+            font-weight: 500;
+        }
+        .kpi-sub.amber { color: var(--primary-amber); }
+        .kpi-sub.cyan { color: var(--primary-accent); }
+        
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+        .chart-box {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--bg-card-border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+        .chart-box h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #fff;
+            border-left: 4px solid var(--primary-accent);
+            padding-left: 10px;
+        }
+        .chart-img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .recs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .rec-card {
+            background: rgba(28, 37, 65, 0.6);
+            border: 1px solid rgba(67, 97, 238, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .rec-card h4 {
+            font-size: 16px;
+            color: var(--primary-accent);
+            margin-bottom: 10px;
+        }
+        .rec-card p {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-title">
+            <h1>ApexPlanet BI Executive Dashboard</h1>
+            <p>Exploratory Data Analysis (EDA) & Strategic Metrics Showcase | FY 2025</p>
+        </div>
+        <div class="badge">14-Day Analytics Project Deliverable</div>
+    </div>
+
+    <!-- KPI Metric Cards Grid -->
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-title">Gross Revenue</div>
+            <div class="kpi-value">₹139.40M</div>
+            <div class="kpi-sub">▲ Exceeded Annual Target (+16.2%)</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Total Orders</div>
+            <div class="kpi-value">1,000</div>
+            <div class="kpi-sub cyan">100% Target Attainment</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Average Order Value (AOV)</div>
+            <div class="kpi-value">₹139,399</div>
+            <div class="kpi-sub">▲ +11.5% vs Industry Benchmark</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Active Customers</div>
+            <div class="kpi-value">947</div>
+            <div class="kpi-sub cyan">Across 8 Strategic Indian Cities</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Repeat Customer Rate</div>
+            <div class="kpi-value">5.49%</div>
+            <div class="kpi-sub amber">Critical Retention Opportunity</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Top Revenue Category</div>
+            <div class="kpi-value">Electronics</div>
+            <div class="kpi-sub cyan">₹50.78M Revenue (36.4% Share)</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Top City by Volume</div>
+            <div class="kpi-value">Patna</div>
+            <div class="kpi-sub cyan">₹20.39M Revenue (147 Orders)</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Highest Basket Hub</div>
+            <div class="kpi-value">Bengaluru</div>
+            <div class="kpi-sub">₹153,882 AOV (+₹14.4k vs Avg)</div>
+        </div>
+    </div>
+
+    <!-- Visual Charts Showcase -->
+    <div class="charts-grid">
+        <div class="chart-box">
+            <h3>Monthly Revenue Trajectory & Order Volume</h3>
+            <img class="chart-img" src="../figures/fig05_temporal_monthly_trends.png" alt="Monthly Trajectory">
+        </div>
+        <div class="chart-box">
+            <h3>Customer RFM Clustering & Segmentation</h3>
+            <img class="chart-img" src="../figures/fig12_customer_rfm_segments.png" alt="RFM Segments">
+        </div>
+        <div class="chart-box">
+            <h3>Geographic Category Composition (₹ Millions)</h3>
+            <img class="chart-img" src="../figures/fig09_bivariate_city_revenue_by_category.png" alt="City Revenue">
+        </div>
+        <div class="chart-box">
+            <h3>Pareto Revenue Contribution Analysis</h3>
+            <img class="chart-img" src="../figures/fig04_pareto_analysis_products_cities.png" alt="Pareto Analysis">
+        </div>
+    </div>
+
+    <!-- Strategic Takeaways -->
+    <h2 style="font-size: 20px; margin-bottom: 20px; color: #fff;">Strategic Recommendations & Execution Roadmap</h2>
+    <div class="recs-grid">
+        <div class="rec-card">
+            <h4>1. VIP Customer Concierge</h4>
+            <p>Champions and Tier-1 customers contribute over 71.8% of gross revenue. Protect and nurture these 364 accounts with dedicated loyalty tiers, exclusive previews, and priority support.</p>
+        </div>
+        <div class="rec-card">
+            <h4>2. Automated Retention Engine</h4>
+            <p>Current repeat purchase rate is 5.49%. Implement automated post-purchase CRM nurture workflows triggered at 30 and 60 days with category-specific accessories and replenishment bundles.</p>
+        </div>
+        <div class="rec-card">
+            <h4>3. Regional Logistics Optimization</h4>
+            <p>With Patna leading transaction count (147 orders) and Bengaluru driving premium basket sizes (₹153.8k AOV), localize warehouse inventory to ensure faster fulfillment and reduced logistics cost.</p>
+        </div>
+        <div class="rec-card">
+            <h4>4. Demographic Campaign Alignment</h4>
+            <p>Electronics is heavily favored by Millennial Males (25-39), while Education and Fashion see high engagement among Gen X Females (40-54). Reallocate ad spend towards these proven buyer personas.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Query,Title,Rows,Execution_Time_ms,Output_File
+Q1_Top_Products_Last_6_Months,Top 5 Products by Revenue in Last 6 Months,5,2.01,sql/query_results\query_1_top_products_last_6_months.csv
+Q2_Monthly_User_Acquisition_Trend,Monthly User Acquisition Trend & Growth Rate,13,1.25,sql/query_results\query_2_monthly_user_acquisition_trend.csv
+Q3_Customer_Lifetime_Value_Segmentation,Customer Lifetime Value (CLV) & Spending Tier Segmentation,3,1.95,sql/query_results\query_3_customer_lifetime_value_segmentation.csv
+Q4_City_Sales_Performance_and_AOV,Geographic City Sales & Average Order Value (AOV) vs National Benchmark,8,1.0,sql/query_results\query_4_city_sales_performance_and_aov.csv
+Q5_Category_Breakdown_by_Demographics,Category Sales Breakdown by Customer Demographics,10,1.54,sql/query_results\query_5_category_breakdown_by_demographics.csv
+Q6_Customer_Retention_and_Repeat_Rates,Customer Retention & Repeat Purchase Analysis,2,0.91,sql/query_results\query_6_customer_retention_and_repeat_rates.csv
+Q7_Daily_Revenue_Moving_Average_Momentum,Daily Sales Velocity & 7-Day / 30-Day Moving Averages,366,2.24,sql/query_results\query_7_daily_revenue_moving_average_momentum.csv

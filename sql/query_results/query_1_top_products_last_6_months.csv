@@ -1,0 +1,6 @@
+revenue_rank,product_name,category,order_count,total_units_sold,gross_revenue,revenue_share_pct
+1,Laptop,Electronics,88,501,13009494.74,18.96
+2,Book,Education,92,542,12739832.53,18.57
+3,Chair,Furniture,87,467,11560952.45,16.85
+4,Shoes,Fashion,81,453,11149392.03,16.25
+5,Rice,Grocery,75,394,10215563.97,14.89
